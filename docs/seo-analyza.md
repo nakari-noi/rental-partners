@@ -271,6 +271,8 @@ B&B Management je prvý napriek najslabšiemu webu, čo ukazuje, že v tejto nik
 
 ## 9. Plán krokov
 
+> **Aktuálny plán (22. 10. 2026): [`docs/plan-rastu.md`](plan-rastu.md).** Tabuľka nižšie je pôvodná verzia z 11. 10.
+
 | Kedy | Krok | Kto | Súhlas klienta |
 |---|---|---|---|
 | **Týždeň 1** | ~~Search Console: indexovanie, dôvody, sitemap~~ hotové 13. 10. | Claude | nie |
