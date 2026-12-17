@@ -27,7 +27,7 @@ const sk = {
   contact: '/kontakt',
   privacy: '/ochrana-osobnych-udajov',
   nav: [
-    { href: '/sluzby', label: 'Služby', children: [{ href: '/sluzby', label: 'Správa bytu (10 %)' }, { href: '/garantovany-prenajom', label: 'Garantovaný nájom' }] },
+    { href: '/sluzby', label: 'Služby', children: [{ href: '/sluzby', label: 'Správa bytu (14 %)' }, { href: '/garantovany-prenajom', label: 'Garantovaný nájom' }] },
     { href: '/cennik', label: 'Cenník' },
     { href: '/vysledky', label: 'Výsledky' },
     { href: '/o-nas', label: 'O nás' },
@@ -78,10 +78,10 @@ const sk = {
     reject: 'Iba nevyhnutné',
   },
   ld: {
-    description: 'Správa bytov na krátkodobý prenájom (Airbnb a Booking) a garantovaný nájom v Bratislave. Byt spravujeme za 10 % z obratu, alebo si ho prenajmeme a platíme pevný mesačný nájom.',
+    description: 'Správa bytov na krátkodobý prenájom (Airbnb a Booking) a garantovaný nájom v Bratislave. Byt spravujeme za 14 % z obratu, alebo si ho prenajmeme a platíme pevný mesačný nájom.',
     catalog: 'Modely spolupráce',
     offerA: 'Správa bytu',
-    offerADesc: 'Prevádzka bytu na Airbnb a Booking za 10 % z obratu: fotenie, inzeráty, hostia, upratovanie, údržba a mesačné vyúčtovanie.',
+    offerADesc: 'Prevádzka bytu na Airbnb a Booking za 14 % z obratu: fotenie, inzeráty, hostia, upratovanie, údržba a mesačné vyúčtovanie.',
     unit: '% z obratu',
     offerB: 'Garantovaný nájom',
     offerBDesc: 'Byt si prenajmeme a majiteľovi platíme dohodnutý pevný nájom každý mesiac bez ohľadu na obsadenosť.',
@@ -93,7 +93,7 @@ const en: typeof sk = {
   contact: '/en/contact',
   privacy: '/en/privacy',
   nav: [
-    { href: '/en/services', label: 'Services', children: [{ href: '/en/services', label: 'Property management (10 %)' }, { href: '/en/guaranteed-rent', label: 'Guaranteed rent' }] },
+    { href: '/en/services', label: 'Services', children: [{ href: '/en/services', label: 'Property management (14 %)' }, { href: '/en/guaranteed-rent', label: 'Guaranteed rent' }] },
     { href: '/en/pricing', label: 'Pricing' },
     { href: '/en/results', label: 'Results' },
     { href: '/en/about', label: 'About' },
@@ -143,10 +143,10 @@ const en: typeof sk = {
     reject: 'Necessary only',
   },
   ld: {
-    description: 'Short-term rental management (Airbnb and Booking) and guaranteed rent in Bratislava. We manage your flat for 10 % of turnover, or rent it from you and pay a fixed monthly rent.',
+    description: 'Short-term rental management (Airbnb and Booking) and guaranteed rent in Bratislava. We manage your flat for 14 % of turnover, or rent it from you and pay a fixed monthly rent.',
     catalog: 'Ways to work together',
     offerA: 'Property management',
-    offerADesc: 'Running your flat on Airbnb and Booking for 10 % of turnover: photography, listings, guests, cleaning, maintenance and a monthly statement.',
+    offerADesc: 'Running your flat on Airbnb and Booking for 14 % of turnover: photography, listings, guests, cleaning, maintenance and a monthly statement.',
     unit: '% of turnover',
     offerB: 'Guaranteed rent',
     offerBDesc: 'We rent the flat and pay the owner an agreed fixed rent every month regardless of occupancy.',

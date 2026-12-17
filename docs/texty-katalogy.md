@@ -22,15 +22,15 @@
 
 ## Krátky popis (do 160 znakov)
 
-> Správa bytov na Airbnb a Booking v Bratislave za 10 % z obratu, alebo garantovaný prenájom s pevnou sumou každý mesiac. Fotenie, hostia, upratovanie.
+> Správa bytov na Airbnb a Booking v Bratislave za 14 % z obratu, alebo garantovaný prenájom s pevnou sumou každý mesiac. Fotenie, hostia, upratovanie.
 
 ## Dlhší popis (do 750 znakov)
 
-> Rental Partners spravujú byty na krátkodobý prenájom v Bratislave. Majiteľom ponúkame dva spôsoby spolupráce. Pri správe bytu prevádzkujeme byt na Airbnb a Booking za 10 % z obratu: fotíme, píšeme inzeráty, nastavujeme ceny, komunikujeme s hosťami, upratujeme, staráme sa o údržbu a každý mesiac posielame vyúčtovanie. Pri garantovanom prenájme si byt od vás prenajmeme a platíme vám pevný nájom vopred každý mesiac, bez ohľadu na obsadenosť. Naše byty majú hodnotenie 4,89 z 5 na Airbnb a 9,6 z 10 na Bookingu. Prídeme sa na váš byt pozrieť a pripravíme odhad výnosu zadarmo a nezáväzne.
+> Rental Partners spravujú byty na krátkodobý prenájom v Bratislave. Majiteľom ponúkame dva spôsoby spolupráce. Pri správe bytu prevádzkujeme byt na Airbnb a Booking za 14 % z obratu: fotíme, píšeme inzeráty, nastavujeme ceny, komunikujeme s hosťami, upratujeme, staráme sa o údržbu a každý mesiac posielame vyúčtovanie. Pri garantovanom prenájme si byt od vás prenajmeme a platíme vám pevný nájom vopred každý mesiac, bez ohľadu na obsadenosť. Naše byty majú hodnotenie 4,89 z 5 na Airbnb a 9,6 z 10 na Bookingu. Prídeme sa na váš byt pozrieť a pripravíme odhad výnosu zadarmo a nezáväzne.
 
 ## Služby (ak katalóg má zoznam služieb)
 
-1. Správa bytu na Airbnb a Booking (10 % z obratu)
+1. Správa bytu na Airbnb a Booking (14 % z obratu)
 2. Garantovaný prenájom bytu
 3. Fotenie bytu a inzeráty
 4. Komunikácia s hosťami a check-in
@@ -59,13 +59,13 @@ Platené balíčky netreba, na odkaz a potvrdenie adresy stačí bezplatný záp
 
 **Nadpis:**
 
-> Správa bytu na Airbnb a Booking v Bratislave za 10 %
+> Správa bytu na Airbnb a Booking v Bratislave za 14 %
 
 **Text:**
 
 > Máte byt v Bratislave a chcete ho prenajímať krátkodobo, ale nechcete riešiť hostí, upratovanie ani ceny? Postaráme sa o všetko.
 >
-> Správa bytu za 10 % z obratu:
+> Správa bytu za 14 % z obratu:
 > • fotenie bytu a inzeráty na Airbnb a Booking
 > • nastavenie cien podľa sezóny
 > • komunikácia s hosťami, príchody a odchody

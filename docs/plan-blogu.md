@@ -33,7 +33,7 @@
 ## Vyradené (rozhodnutie klienta 13. 10. 2026)
 
 - **3, 4, 5** Daňové články (daň z prenájmu bytu, daň pre dôchodcu, živnosť a DPH): nepíšeme.
-- **9** Airbnb alebo Booking: nepíšeme, byty inzerujeme na oboch naraz, porovnanie nedáva zmysel. Fakt, že 10 % platí pre obe platformy, ostáva v článkoch 1 a 11.
+- **9** Airbnb alebo Booking: nepíšeme, byty inzerujeme na oboch naraz, porovnanie nedáva zmysel. Fakt, že 14 % platí pre obe platformy, ostáva v článkoch 1 a 11.
 
 ## Ako budú články napísané
 

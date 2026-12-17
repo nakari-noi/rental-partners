@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
 import Check from '../components/Check.astro';
 
-// Správa bytu za 10 % (model A). Texty služieb, postup a otázky sú z docs/fakty.md, docs/texty.md a cenníka, nič navyše.
+// Správa bytu za 14 % (model A). Texty služieb, postup a otázky sú z docs/fakty.md, docs/texty.md a cenníka, nič navyše.
 // Upratovanie pri správe (odpoveď klienta 13. 10.): zabezpečujeme ho my, hosť pri rezervácii platí poplatok za upratovanie, zúčtuje sa vo vyúčtovaní.
 
 // Ilustračný rok: výnos z krátkodobého prenájmu podľa mesiacov (ako v cenníku) a dlhodobý nájom ako čiara.
@@ -38,8 +38,8 @@ const faq = [
 ];
 const star = 'M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z';
 ---
-<Base title="Správa bytu na Airbnb a Booking za 10 %" breadcrumb="Správa bytu" faq={faq} service={{ name: 'Správa bytu na Airbnb a Booking', serviceType: 'Správa krátkodobého prenájmu', description: 'Fotenie, inzeráty a ceny, komunikácia s hosťami, upratovanie, údržba a mesačné vyúčtovanie bytu na krátkodobý prenájom v Bratislave za 10 % z obratu.' }} description="Čo robí správca Airbnb: fotenie, inzeráty a ceny, komunikácia s hosťami, upratovanie, údržba a mesačné vyúčtovanie. Správa bytu v Bratislave za 10 %.">
-  <!-- Hero: hlavný prínos vľavo, motív „byt + dôkaz“ vpravo (naklonená fotka s kartou 10 %) -->
+<Base title="Správa bytu na Airbnb a Booking za 14 %" breadcrumb="Správa bytu" faq={faq} service={{ name: 'Správa bytu na Airbnb a Booking', serviceType: 'Správa krátkodobého prenájmu', description: 'Fotenie, inzeráty a ceny, komunikácia s hosťami, upratovanie, údržba a mesačné vyúčtovanie bytu na krátkodobý prenájom v Bratislave za 14 % z obratu.' }} description="Čo robí správca Airbnb: fotenie, inzeráty a ceny, komunikácia s hosťami, upratovanie, údržba a mesačné vyúčtovanie. Správa bytu v Bratislave za 14 %.">
+  <!-- Hero: hlavný prínos vľavo, motív „byt + dôkaz“ vpravo (naklonená fotka s kartou 14 %) -->
   <section class="wrap grid lg:grid-cols-[1.05fr_0.95fr] gap-12 lg:gap-14 pt-10 pb-14 lg:pt-14 lg:pb-20 items-center">
     <div class="flex flex-col gap-6">
       <h1 class="chip self-start">Správa bytu na Airbnb a Booking v Bratislave</h1>
@@ -60,8 +60,8 @@ const star = 'M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1
       </div>
       <span class="absolute top-6 right-4 sm:right-6 px-3.5 py-2 bg-white/95 rounded-full text-[13px] font-bold text-ink shadow-[var(--shadow-float)]">Airbnb a Booking</span>
       <div class="absolute left-0 bottom-0 w-[min(330px,88%)] flex flex-col gap-2 p-6 bg-surface rounded-[var(--radius-card)] shadow-[var(--shadow-float)]">
-        <div class="flex items-baseline gap-2"><span class="display text-[64px] leading-[0.9] font-bold tracking-[-0.04em] text-accent">10 %</span><span class="display text-lg font-semibold">z obratu</span></div>
-        <span class="text-[14px] leading-snug text-ink-soft">Z príjmov z pobytov si berieme desatinu. Keď byt nezarába, nezarábame ani my.</span>
+        <div class="flex items-baseline gap-2"><span class="display text-[64px] leading-[0.9] font-bold tracking-[-0.04em] text-accent">14 %</span><span class="display text-lg font-semibold">z obratu</span></div>
+        <span class="text-[14px] leading-snug text-ink-soft">Z príjmov z pobytov si berieme 14&nbsp;%. Keď byt nezarába, nezarábame ani my.</span>
       </div>
     </div>
   </section>
@@ -137,7 +137,7 @@ const star = 'M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1
       <div class="flex flex-col gap-5">
         <p class="eyebrow">Vyúčtovanie</p>
         <h2 class="text-[32px] md:text-[42px] font-bold tracking-[-0.02em] leading-[1.1] text-pretty">Každý mesiac čierne na bielom</h2>
-        <p class="text-[17px] leading-relaxed text-ink-soft">Dostanete prehľad: príjmy z pobytov, naša odmena 10 % a suma, ktorá ide vám.</p>
+        <p class="text-[17px] leading-relaxed text-ink-soft">Dostanete prehľad: príjmy z pobytov, naša odmena 14 % a suma, ktorá ide vám.</p>
         <ul class="flex flex-col gap-2.5"><Check>Prehľad príjmov a rezervácií za mesiac</Check><Check>Prehľad obsadenosti bytu</Check><Check>Peniaze do 10. dňa nasledujúceho mesiaca</Check></ul>
       </div>
       <div class="relative py-6">
@@ -147,8 +147,8 @@ const star = 'M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1
             <span class="chip !py-1 !px-2.5 text-[12px] whitespace-nowrap">ilustračný príklad</span>
           </div>
           <div class="flex justify-between gap-4 py-2.5 border-b border-sand text-[15px]"><span>Príjmy z pobytov</span><b class="whitespace-nowrap">2 000 €</b></div>
-          <div class="flex justify-between gap-4 py-2.5 border-b border-sand text-[15px]"><span>Odmena Rental Partners (10 %)</span><b class="whitespace-nowrap">− 200 €</b></div>
-          <div class="flex justify-between gap-4 py-3 text-[17px]"><b>Zostáva vám</b><b class="display text-[28px] leading-none text-sage whitespace-nowrap">1 800 €</b></div>
+          <div class="flex justify-between gap-4 py-2.5 border-b border-sand text-[15px]"><span>Odmena Rental Partners (14 %)</span><b class="whitespace-nowrap">− 280 €</b></div>
+          <div class="flex justify-between gap-4 py-3 text-[17px]"><b>Zostáva vám</b><b class="display text-[28px] leading-none text-sage whitespace-nowrap">1 720 €</b></div>
           <p class="text-[12px] leading-relaxed text-ink-muted">Pri garantovanom nájme vyúčtovanie odpadá, dostávate dohodnutú sumu.</p>
         </div>
         <span class="absolute -bottom-1 left-4 md:left-auto md:right-[300px] inline-flex items-center gap-2 px-3.5 py-2 bg-sage-deep text-white rounded-full text-[13px] font-bold shadow-[var(--shadow-float)]">

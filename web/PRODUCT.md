@@ -14,7 +14,7 @@ Guests who book the managed flats are not a user group for this site — they bo
 
 ## Product Purpose
 
-Rental Partners manages short-term rental apartments in Bratislava for owners under two models: (A) full management for 10% of turnover — the owner keeps the flat, the company runs it on Airbnb/Booking; (B) guaranteed rent — the company leases the flat from the owner for a fixed monthly rent and sublets it short-term at its own risk. The site's job is to convert a flat owner into a contact-form submission (a free, non-binding yield estimate and site visit).
+Rental Partners manages short-term rental apartments in Bratislava for owners under two models: (A) full management for 14% of turnover — the owner keeps the flat, the company runs it on Airbnb/Booking; (B) guaranteed rent — the company leases the flat from the owner for a fixed monthly rent and sublets it short-term at its own risk. The site's job is to convert a flat owner into a contact-form submission (a free, non-binding yield estimate and site visit).
 
 ## Positioning
 

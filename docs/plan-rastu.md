@@ -64,7 +64,7 @@ Google potrebuje vidieť „Rental Partners“, Bratislavu, telefón a web na vi
 | Krok | Kedy | Prečo |
 |---|---|---|
 | **Článok 1** Garantovaný prenájom alebo správa bytu (plán blogu) | koncept do 25. 10., vyjde 27. 10. | podporí stránku, ktorá je už 1. |
-| **Domov: „Rental Partners“ na začiatok titulku** (napr. „Rental Partners: správa Airbnb v Bratislave za 10 %“) | návrh do 25. 10. | pri hľadaní značky sa dnes ukazuje anglický Domov, nie slovenský |
+| **Domov: „Rental Partners“ na začiatok titulku** (napr. „Rental Partners: správa Airbnb v Bratislave za 14 %“) | návrh do 25. 10. | pri hľadaní značky sa dnes ukazuje anglický Domov, nie slovenský |
 | **Upútavka na článok o registri na Domove** | po súhlase majiteľa | je to naša najúspešnejšia stránka (5 kliknutí, 62 zobrazení za týždeň) |
 | Článok o registri: doplniť krok za krokom a termíny, aktualizácia 5. 1. 2027 keď sa spustí register | november a 5. 1. | z 2. na 1. miesto, hľadanosť porastie v decembri až februári |
 | **O nás** na 600 až 800 slov, autor článkov s celým menom | keď dodáte fakty a súhlas | dôvera Googlu aj majiteľov |

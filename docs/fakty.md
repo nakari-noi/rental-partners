@@ -4,7 +4,7 @@ Odpovede Tomáša z 8. 9. 2026 na otázky k blogu a k zmluvným podmienkam. Sú 
 
 ## Zmluvné podmienky
 
-| Téma | Správa za 10 % | Garantovaný nájom |
+| Téma | Správa za 14 % | Garantovaný nájom |
 |---|---|---|
 | Výplata | po mesačnom vyúčtovaní, do 10. dňa nasledujúceho mesiaca | vopred, vždy k 15. dňu v mesiaci |
 | Výpovedná lehota | 30 dní | individuálne, podľa podmienok vopred dohodnutých s majiteľom |
@@ -24,7 +24,7 @@ Odpovede Tomáša z 8. 9. 2026 na otázky k blogu a k zmluvným podmienkam. Sú 
 - **Kľúče a check-in:** kľúče sú v schránke na kľúče alebo v boxe. Hosť dostane pokyny vopred.
 - **Škody:** nie sú také časté, ako si ľudia myslia, ale stávajú sa. Väčšinou sa vyriešia interne tak, že to majiteľ nemusí riešiť.
 - **Poistenie:** **nepísať o ňom.** Byty sa na krátkodobý prenájom nepoisťujú. Téma je z článku vyhodená.
-- **Prvý hosť:** pri správe za 10 % od 2 dní do týždňa od podpisu. Pri garantovanom nájme závisí od toho, či je byt zariadený; ak áno, rovnako.
+- **Prvý hosť:** pri správe za 14 % od 2 dní do týždňa od podpisu. Pri garantovanom nájme závisí od toho, či je byt zariadený; ak áno, rovnako.
 - **Väčšie opravy pri správe:** záleží na tom, čím a ako boli spôsobené.
 
 ## Ešte nezodpovedané

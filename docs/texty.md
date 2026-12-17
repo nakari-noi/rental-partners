@@ -31,7 +31,7 @@ Zásady, ktoré držím: nespomínať počet bytov · čísla len ako ilustračn
 
 **Nadpis:** Váš byt, náš tím. Za vás riešime *hostí. / fotenie. / upratovanie. / ceny.* (slová sa striedajú)
 
-**Podnadpis:** Sme partneri, nie sprostredkovatelia. Byt vám buď spravujeme za 10 % z obratu, alebo si ho od vás prenajmeme a platíme vám pevný nájom. V oboch prípadoch sa o všetko staráme my.
+**Podnadpis:** Sme partneri, nie sprostredkovatelia. Byt vám buď spravujeme za 14 % z obratu, alebo si ho od vás prenajmeme a platíme vám pevný nájom. V oboch prípadoch sa o všetko staráme my.
 
 **Tlačidlá:** Chcem odhad výnosu · Dva spôsoby spolupráce ↓
 
@@ -43,7 +43,7 @@ Zásady, ktoré držím: nespomínať počet bytov · čísla len ako ilustračn
 **Sekcia: Modely spolupráce**
 - Nadpis: Dva spôsoby, ako s nami spolupracovať
 - Podnadpis: Vyberiete si podľa toho, či chcete vyšší výnos, alebo istý príjem. O byt sa v oboch prípadoch staráme rovnako.
-- Karta **Správa bytu** (štítok *10 % z obratu*): Byt zostáva váš a my ho prevádzkujeme na Airbnb a Booking. Vy dostávate výnos podľa obsadenosti — v silnej sezóne viac — a my z neho desatinu.
+- Karta **Správa bytu** (štítok *14 % z obratu*): Byt zostáva váš a my ho prevádzkujeme na Airbnb a Booking. Vy dostávate výnos podľa obsadenosti — v silnej sezóne viac — a my z neho 14 %.
   - ✓ Najvyšší možný výnos z bytu · ✓ Mesačné vyúčtovanie, prehľad o každom pobyte · ✓ Príjem sa mesiac od mesiaca líši
   - Pre majiteľov, ktorí chcú z bytu vyťažiť maximum.
 - Karta **Garantovaný nájom** (štítok *pevná suma mesačne*): Byt nám prenajmete a my vám platíme dohodnutý nájom každý mesiac — bez ohľadu na to, či bol byt plný alebo prázdny. Krátkodobý prenájom, hostí aj starostlivosť riešime na vlastné riziko.
@@ -84,9 +84,9 @@ Kvapkajúci kohútik, zaseknutý zámok, vypálená žiarovka — riešime hneď
 - ✓ Drobné opravy · ✓ Koordinácia remeselníkov pri väčších poruchách · ✓ Pravidelná kontrola bytu
 
 **05 Mesačné vyúčtovanie**
-Každý mesiac dostanete prehľad: príjmy z pobytov, naša odmena 10 % a suma, ktorá ide vám.
+Každý mesiac dostanete prehľad: príjmy z pobytov, naša odmena 14 % a suma, ktorá ide vám.
 - ✓ Prehľad príjmov a rezervácií za mesiac · ✓ Výplata [DOPLNIŤ: kedy a ako] · ✓ Prístup k obsadenosti [DOPLNIŤ: ako majiteľ vidí kalendár]
-- Ukážka (ilustračný príklad): Príjmy z pobytov 2 000 € · Odmena Rental Partners (10 %) −200 € · Zostáva vám 1 800 € · *Pri garantovanom nájme vyúčtovanie odpadá — dostávate dohodnutú sumu.*
+- Ukážka (ilustračný príklad): Príjmy z pobytov 2 000 € · Odmena Rental Partners (14 %) −280 € · Zostáva vám 1 720 € · *Pri garantovanom nájme vyúčtovanie odpadá — dostávate dohodnutú sumu.*
 
 **Sekcia: Začíname — Čo potrebujeme od vás**
 - Byt — Zariadený a pripravený na hostí. Ak nie je, na prvom stretnutí povieme, čo doplniť.
@@ -102,8 +102,8 @@ Každý mesiac dostanete prehľad: príjmy z pobytov, naša odmena 10 % a suma, 
 **Nadpis:** Vyberte si, ako chcete z bytu zarábať
 **Podnadpis:** Maximálny výnos, alebo rovnaký príjem každý mesiac. Kliknite na model — o byt sa v oboch prípadoch staráme my.
 
-**Karta A · Správa bytu — 10 % z obratu**
-Byt zostáva váš a my ho prevádzkujeme na Airbnb a Booking. Z príjmov z pobytov si berieme desatinu — keď byt nezarába, nezarábame ani my.
+**Karta A · Správa bytu — 14 % z obratu**
+Byt zostáva váš a my ho prevádzkujeme na Airbnb a Booking. Z príjmov z pobytov si berieme 14 % — keď byt nezarába, nezarábame ani my.
 Pre majiteľov, ktorí chcú z bytu vyťažiť maximum.
 
 **Karta B · Garantovaný nájom — Pevná suma každý mesiac**
@@ -116,7 +116,7 @@ Pre majiteľov, ktorí chcú istotu a nulové starosti.
 - ✓ Byt si môžete blokovať aj pre seba [DOPLNIŤ: pravidlá]
 - ✓ Výplata [DOPLNIŤ: kedy a ako]
 - ✓ Zmluva na [DOPLNIŤ: dĺžka], výpovedná lehota [DOPLNIŤ]
-- Ako to vyzerá v číslach (ilustračný príklad): Čísla sú ilustračné. Reálny odhad pre váš byt urobíme na stretnutí podľa lokality, veľkosti a sezóny. — Príjmy 2 000 € · Odmena 10 % −200 € · Zostáva vám 1 800 €
+- Ako to vyzerá v číslach (ilustračný príklad): Čísla sú ilustračné. Reálny odhad pre váš byt urobíme na stretnutí podľa lokality, veľkosti a sezóny. — Príjmy 2 000 € · Odmena 14 % −280 € · Zostáva vám 1 720 €
 
 **Detail B — Ako funguje garantovaný nájom**
 - ✓ Istý príjem, aj keď je byt prázdny — riziko obsadenosti je naše
@@ -132,9 +132,9 @@ Pre majiteľov, ktorí chcú istotu a nulové starosti.
 
 **Porovnanie — Čo riešite vy, a čo my** (Bežný dlhodobý prenájom vedľa vybraného modelu.)
 
-| | Dlhodobý prenájom | A · Správa 10 % | B · Garantovaný nájom |
+| | Dlhodobý prenájom | A · Správa 14 % | B · Garantovaný nájom |
 |---|---|---|---|
-| Váš príjem | Pevný nájom od nájomcu | 90 % obratu, podľa obsadenosti | Pevný nájom od nás |
+| Váš príjem | Pevný nájom od nájomcu | 86 % obratu, podľa obsadenosti | Pevný nájom od nás |
 | Prázdne obdobia | Hľadáte nájomcu, byt stojí | Ceny a obsadenosť ladíme my | Naše riziko, váš nájom sa nemení |
 | Kto rieši ľudí v byte | Vy | My | My |
 | Stav bytu | Vidíte ho raz za rok | Kontrola po každom pobyte | Kontrola po každom pobyte |
@@ -203,7 +203,7 @@ Dnes sa staráme o desiatky bytov v centre Bratislavy a stále platí to, s čí
 **Nadpis:** Poďme sa porozprávať o vašom byte
 **Podnadpis:** Napíšte nám pár informácií o byte. Ozveme sa [DOPLNIŤ: do 24 hodín?] a dohodneme stretnutie priamo v byte — odhad výnosu je zadarmo a nezáväzný.
 
-**Formulár:** Meno a priezvisko · Telefón · E-mail · Kde je byt (mestská časť) *napr. Staré Mesto* · Veľkosť bytu (výber) · Byt je momentálne: Prázdny / Prenajatý dlhodobo / Už na Airbnb / Booking · Zaujíma ma: Správa bytu · 10 % / Garantovaný nájom / Neviem, poraďte mi · Čo by ste chceli vedieť (nepovinné) · ☐ Súhlasím so spracovaním údajov na účel odpovede na môj dopyt. [DOPLNIŤ: odkaz na zásady ochrany osobných údajov] · tlačidlo **Chcem odhad výnosu**
+**Formulár:** Meno a priezvisko · Telefón · E-mail · Kde je byt (mestská časť) *napr. Staré Mesto* · Veľkosť bytu (výber) · Byt je momentálne: Prázdny / Prenajatý dlhodobo / Už na Airbnb / Booking · Zaujíma ma: Správa bytu · 14 % / Garantovaný nájom / Neviem, poraďte mi · Čo by ste chceli vedieť (nepovinné) · ☐ Súhlasím so spracovaním údajov na účel odpovede na môj dopyt. [DOPLNIŤ: odkaz na zásady ochrany osobných údajov] · tlačidlo **Chcem odhad výnosu**
 
 **Radšej priamo?** Tomáš +421 903 989 040 · Amanda +421 944 945 045 · rentalpartners2026@gmail.com · Námestie 1. mája 11, 811 06 Bratislava – Staré Mesto
 

@@ -122,6 +122,8 @@
 
 ## ▶ KDE SME SKONČILI 13. 10. 2026 VEČER (pokračovať presne tu)
 
+**17. 12. 2026: odmena za správu bytu sa mení z 10 % na 14 % (rozhodnutie klienta).** **✅ NASADENÉ 17. 12.** na pokyn klienta. Zmenené: celý web SK aj EN, štruktúrované dáta, llms.txt, og obrázky, článok na blogu, príklad 2 000 € → 280 € → 1 720 €, „86 % obratu“, `fakty.md`, `texty.md`, `texty-katalogy.md`. Staršie analýzy, SEO audit a plátno ostávajú s 10 % ako historický stav. „Výnos o 40 až 60 % vyšší“ platí aj pri 14 % (klient potvrdil 17. 12.). Otvorené: skontrolovať 10 % mimo webu (Google profil, katalógy, Bazoš).
+
 **Plán rastu 22. 10.: [`docs/plan-rastu.md`](plan-rastu.md)** (recenzie, meno firmy všade, obsah, odkazy, kontroly 3. 11., 17. 11., 1. 12., 15. 12., 5. 1.). 22. 10. overené: „rental partners“ ukazuje panel firmy z Dallasu, náš profil len „Spravujete tento profil“; z prvých 9 výsledkov je 5 našich stránok.
 
 **Kontrola 20. 10. 2026:** web OK (19/19 stránok 200, 5/5 hlavičiek). Index: najmenej 13 stránok (HTTPS prehľad 13, oba články a /en/guaranteed-rent overené ako indexované), mimo indexu hlavne /en/services (objavené), /en/about, /en/contact, /en/results, /en/privacy, /ochrana-osobnych-udajov; prehľad Strany v GSC je zo 12. 10. Výkonnosť 28 dní: 15 kliknutí, 205 zobrazení, pozícia 6,2. Najlepšia stránka článok o registri (5 kliknutí, 62 zobrazení). Pozície: „garantovaný prenájom bratislava“ 1., „register krátkodobých prenájmov“ 2., „správa airbnb bratislava“ mimo top 9. „rental partners“: stále panel Rental Partners Holdings (Dallas), prvý náš výsledok /en, nie SK Domov. **Prvá Google recenzia 5/5 (Natália Palušová)**, treba odpovedať. Bing web zrejme ešte nemá (navrhnuté Bing Webmaster Tools cez import z GSC).

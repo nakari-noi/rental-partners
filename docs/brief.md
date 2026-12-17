@@ -5,7 +5,7 @@
 - **Čo robí:** správa bytov na krátkodobý prenájom (Airbnb, Booking a ďalšie platformy)
 - **Kde pôsobí:** Bratislava (zatiaľ)
 - **Dva modely spolupráce:**
-  - **A · Správa bytu** — byt zostáva majiteľovi, firma ho prevádzkuje, odmena **10 % z obratu**
+  - **A · Správa bytu** — byt zostáva majiteľovi, firma ho prevádzkuje, odmena **14 % z obratu**
   - **B · Garantovaný nájom** — majiteľ byt prenajme firme za **pevný mesačný nájom**, firma ho ďalej prenajíma krátkodobo na vlastné riziko a stará sa o všetko
 - **Na webe nespomínať počet spravovaných bytov** (16 — majiteľ ho považuje za malé číslo)
 - **Príklady s číslami** len ako jasne označené ilustračné (vymyslené) čísla, nie kalkulačka
@@ -47,7 +47,7 @@ Tri typy návštevníkov webu:
 
 - **Domov** — hero, hlavný benefit, ako to funguje v 3 krokoch, výsledky, CTA
 - **Služby** — detailný rozpis toho, čo firma preberá
-- **Cenník** — 10 % z obratu, čo je zahrnuté, porovnanie s dlhodobým prenájmom
+- **Cenník** — 14 % z obratu, čo je zahrnuté, porovnanie s dlhodobým prenájmom
 - **Referencie / Výsledky** — Airbnb hodnotenia, recenzie, portfólio bytov
 - **O nás** — kto sme, prečo Bratislava, tím
 - **Kontakt** — dopytový formulár (nezáväzná konzultácia / odhad výnosu)

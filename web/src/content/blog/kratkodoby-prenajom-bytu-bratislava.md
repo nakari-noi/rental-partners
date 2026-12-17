@@ -11,7 +11,7 @@ faq:
   - q: "Potrebujem na Airbnb živnosť?"
     a: "Závisí od toho, aké služby hosťom poskytujete. Je to najčastejšia otázka majiteľov a venujeme jej samostatný článok."
   - q: "Kedy dostanem peniaze?"
-    a: "Pri správe za 10 % po mesačnom vyúčtovaní, do 10. dňa nasledujúceho mesiaca. Pri garantovanom nájme vopred, vždy k 15. dňu v mesiaci."
+    a: "Pri správe za 14 % po mesačnom vyúčtovaní, do 10. dňa nasledujúceho mesiaca. Pri garantovanom nájme vopred, vždy k 15. dňu v mesiaci."
   - q: "Môžem byt používať aj ja?"
     a: "Áno. Pri správe aj pri garantovanom nájme si byt môžete blokovať pre seba. Ako často a s akým predstihom, dohodneme prípad od prípadu."
   - q: "Čo je register krátkodobých prenájmov?"
@@ -75,9 +75,9 @@ Nič z toho nie je dôvod krátkodobý prenájom nerobiť. Je to dôvod robiť h
 
 Ak sa vám do prevádzky nechce, máte dve možnosti. Obe fungujú tak, že byt zostáva váš a o hostí, upratovanie, ceny aj údržbu sa staráme my. Líšia sa v tom, ako dostávate peniaze a kto nesie riziko obsadenosti.
 
-### Správa bytu za 10 % z obratu
+### Správa bytu za 14 % z obratu
 
-Byt prevádzkujeme na Airbnb a Booking a z príjmov z pobytov si berieme desatinu. Keď byt nezarába, nezarábame ani my. Výnos je preto najvyšší možný, ale mesiac od mesiaca sa líši.
+Byt prevádzkujeme na Airbnb a Booking a z príjmov z pobytov si berieme 14&nbsp;%. Keď byt nezarába, nezarábame ani my. Výnos je preto najvyšší možný, ale mesiac od mesiaca sa líši.
 
 - Peniaze dostávate po mesačnom vyúčtovaní, vždy do 10. dňa nasledujúceho mesiaca.
 - Náklady na prevádzku, teda energie, internet, spotrebný materiál a poplatky platforiem, hradí majiteľ. Menšie opravy hradíme my. Pri väčších opravách záleží na tom, čím a ako vznikli.
